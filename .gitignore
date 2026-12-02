@@ -15,3 +15,12 @@ wj_cv/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Paper PDFs (local reference only)
+papers/
+
+# Slide decks (large; CV deck embeds unpublished videos)
+cv/*.pptx
+
+# Source videos (local only)
+video/
